@@ -95,6 +95,7 @@ Tampilan dibuat menggunakan:
 
 ---
 
+```
 # 📂 Struktur Project
 rangkaian-listrik/
 │
@@ -104,6 +105,7 @@ rangkaian-listrik/
 └── img/
 ├── on.jpeg
 └── off.jpeg
+```
 
 # 🎯 Tujuan Pembelajaran
 

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simulasi Rangkaian Listrik</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Simulasi Rangkaian Listrik</h1>
+
+    <section class="card">
+      <h2>Rangkaian 1 (3 Lampu)</h2>
+
+      <div class="lampu-container">
+        <img id="r1_l1" src="img/off.jpeg" />
+        <img id="r1_l2" src="img/off.jpeg" />
+        <img id="r1_l3" src="img/off.jpeg" />
+      </div>
+
+      <div class="button-group">
+        <button onclick="r1_satuPersatu()">Button 1 (Seri)</button>
+        <button onclick="r1_semua()">Button 2 (Paralel)</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Rangkaian 2 (4 Lampu)</h2>
+
+      <div class="lampu-container">
+        <img id="r2_a" src="img/off.jpeg" />
+        <img id="r2_b" src="img/off.jpeg" />
+        <img id="r2_c" src="img/off.jpeg" />
+        <img id="r2_d" src="img/off.jpeg" />
+      </div>
+
+      <div class="button-group">
+        <button onclick="r2_satuPersatu()">Button 1 (Seri)</button>
+        <button onclick="r2_semua()">Button 2 (Paralel)</button>
+        <button onclick="r2_kelompok()">Button 3 (AB & CD)</button>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
